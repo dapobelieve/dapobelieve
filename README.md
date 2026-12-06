@@ -1,172 +1,50 @@
-<h1 align="left" id="">:computer: Hello there! I'm Dapo</h1>
-<h3 align="left">I am a versatilist, interested in building simple, scalable, and secure software solutions.</h3>
+<a href="https://dapo.dev">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.png">
+    <img alt="Dapo Michaels. Senior Software Engineer: Go, TypeScript and DevOps. dapo.dev" src="./assets/banner-light.png" width="100%">
+  </picture>
+</a>
 
-<p align="left">
-  <a href="https://github.com/dapobelieve/dapobelieve">
-    <img src="https://komarev.com/ghpvc/?username=dapobelieve" alt="page views" />
-  </a>
-  <a href="https://stackoverflow.com/users/5630721">
-    <img alt="Stack Exchange reputation" src="https://img.shields.io/stackexchange/stackoverflow/r/4868262?color=orange&label=reputation&logo=stackoverflow">
-  </a>
-  <a href="https://github.com/dapobelieve?tab=followers">
-    <img alt="GitHub followers" src="https://img.shields.io/github/followers/dapobelieve?color=green&logo=github">
-  </a>
+Hi, I'm Dapo. I'm a senior software engineer with 10+ years of experience bridging the gap between "it works on my machine" and production-ready systems. I focus on building simple, scalable, and secure software across Go, TypeScript, complex database architectures, and modern DevOps.
+
+I'm open to new opportunities and interesting engineering problems. [Get in touch](mailto:dapomichaels@gmail.com).
+
+<p>
+<a href="https://dapo.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/website-dark.png"><img alt="Website" src="./assets/buttons/website-light.png" height="34"></picture></a>&nbsp;
+<a href="https://www.linkedin.com/in/dapo/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/linkedin-dark.png"><img alt="LinkedIn" src="./assets/buttons/linkedin-light.png" height="34"></picture></a>&nbsp;
+<a href="https://x.com/CodeDrogo"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/x-dark.png"><img alt="X" src="./assets/buttons/x-light.png" height="34"></picture></a>&nbsp;
+<a href="mailto:dapomichaels@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/email-dark.png"><img alt="Email" src="./assets/buttons/email-light.png" height="34"></picture></a>&nbsp;
 </p>
 
-[//]: # (<a href="#dapobelieve-title">)
+**Domain Experience:** Fintech · Edtech · Insurance · Mobility · **Core Stack:** Go · TypeScript · PostgreSQL · Docker · Kubernetes · Terraform
 
-[//]: # (  <img src="https://raw.githubusercontent.com/dapobelieve/github-stats-transparent/output/generated/overview.svg" alt="dapobelieve" align="right" />)
-
-[//]: # (</a>)
-
-[//]: # (- :office: &nbsp;I'm currently working at **[84.51°]**)
-- :mailbox: &nbsp;Ask me anything on my **[issues page]**
-- :computer: &nbsp;Connect with me on **[LinkedIn]**
-
-<br>
-
-<!---
-
-<h2 align="left" id="dapobelieve-tech">Favorite Tech</h2>
-
-> Tools, languages, and other things that I like to work with.
+### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/head-work-dark.png"><img alt="" src="./assets/icons/head-work-light.png" height="24" align="top"></picture>&nbsp; What I work on
 
 <table>
-  <tr>
-    <td align="center" width="96">
-      <a href="#dapobelieve-tech">
-        <img src="./img/csharp-original.svg" width="48" height="48" alt="C#" />
-      </a>
-      <br>C#&nbsp;(Core)
-    </td>
-    <td align="center" width="96">
-      <a href="#dapobelieve-tech">
-        <img src="./img/python-original.svg" width="48" height="48" alt="Python" />
-      </a>
-      <br>Python
-    </td>
-    <td align="center" width="96">
-      <a href="#dapobelieve-tech">
-        <img src="./img/go-flat.svg" width="48" height="48" alt="Golang" />
-      </a>
-      <br>Go
-    </td>
-    <td align="center" width="96">
-      <a href="#dapobelieve-tech">
-        <img src="https://jsonnet.org/img/isologo.svg" width="48" height="48" alt="Jsonnet" />
-      </a>
-      <br>Jsonnet
-    </td>
-    <td align="center" width="96">
-      <a href="#dapobelieve-tech">
-        <img src="./img/typescript-original.svg" width="48" height="48" alt="TypeScript" />
-      </a>
-      <br>TypeScript
-    </td>
-    <td align="center" width="96">
-      <a href="#dapobelieve-tech">
-        <img src="./img/javascript-original.svg" width="48" height="48" alt="JavaScript" />
-      </a>
-      <br>JavaScript
-    </td>
-    <td align="center" width="96">
-      <a href="#dapobelieve-tech" >
-        <img src="./img/react-original.svg" width="48" height="48" alt="React" />
-      </a>
-      <br>React
-    </td>
-    <td align="center" width="96">
-      <a href="#dapobelieve-tech">
-        <img src="./img/bootstrap-plain.svg" width="48" height="48" alt="Bootstrap" />
-      </a>
-      <br>Bootstrap
-    </td>
-    <td align="center" width="96">
-      <a href="#dapobelieve-tech">
-        <img src="./img/sass-original.svg" width="48" height="48" alt="Sass" />
-      </a>
-      <br>Sass
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="96"> 
-      <a href="#dapobelieve-tech" >
-        <img src="./img/docker-original.svg" width="48" height="48" alt="Docker" />
-      </a>
-      <br>Docker
-    </td>
-    <td align="center" width="96">
-      <a href="#dapobelieve-tech" >
-        <img src="https://raw.githubusercontent.com/cncf/artwork/master/projects/kubernetes/icon/color/kubernetes-icon-color.svg" width="48" height="48" alt="Kubernetes" />
-      </a>
-      <br>Kubernetes
-    </td>
-    <td align="center"  width="96">
-      <a href="#dapobelieve-tech">
-        <img src="./img/debian-original.svg" width="48" height="48" alt="Debian" />
-      </a>
-      <br>Debian
-    </td>
-    <td align="center"  width="96">
-      <a href="#dapobelieve-tech">
-        <img src="./img/redhat-original.svg" width="48" height="48" alt="RHEL" />
-      </a>
-      <br>RHEL
-    </td>
-    <td align="center" width="96">
-      <a href="#dapobelieve-tech">
-        <img src="https://raw.githubusercontent.com/PowerShell/PowerShell/master/assets/ps_black_128.svg" width="48" height="48" alt="Powershell" />
-      </a>
-      <br>Powershell
-    </td>
-    <td align="center"  width="96">
-      <a href="#dapobelieve-tech">
-        <img src="./img/mysql-original.svg" width="48" height="48" alt="MySQL" />
-      </a>
-      <br>MySQL
-    </td>
-    <td align="center" width="96">
-      <a href="#dapobelieve-tech" >
-        <img src="https://raw.githubusercontent.com/grafana/grafana/master/public/img/grafana_icon.svg" width="48" height="48" alt="Grafana" />
-      </a>
-      <br>Grafana
-    </td>
-    <td align="center" width="96">
-      <a href="#dapobelieve-tech" >
-        <img src="https://github.com/cncf/artwork/blob/master/projects/prometheus/icon/color/prometheus-icon-color.svg" width="48" height="48" alt="Prometheus" />
-      </a>
-      <br>Prometheus
-    </td>
-    <td align="center" width="96">
-      <a href="#dapobelieve-tech" >
-        <img src="https://raw.githubusercontent.com/cncf/artwork/master/projects/thanos/icon/color/thanos-icon-color.svg" width="48" height="48" alt="Thanos" />
-      </a>
-      <br>Thanos
-    </td>
-  </tr>
+<tr>
+<td width="33%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/theme-systems-dark.png"><img alt="" src="./assets/icons/theme-systems-light.png" width="48"></picture><br>
+<b>Distributed systems &amp; backend</b><br>
+High-throughput services, APIs, and resilient database architectures in Go and TypeScript.
+</td>
+<td width="33%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/theme-devops-dark.png"><img alt="" src="./assets/icons/theme-devops-light.png" width="48"></picture><br>
+<b>DevOps &amp; cloud infrastructure</b><br>
+Containers, Kubernetes, GitOps, and Infrastructure as Code built to scale reliably.
+</td>
+<td width="33%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/theme-fullstack-dark.png"><img alt="" src="./assets/icons/theme-fullstack-light.png" width="48"></picture><br>
+<b>Full-stack product engineering</b><br>
+Shipping simple, maintainable web and mobile applications from local dev to production.
+</td>
+</tr>
 </table>
 
-<h2 align="left">Coding Activity</h2>
+### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/head-repos-dark.png"><img alt="" src="./assets/icons/head-repos-light.png" height="24" align="top"></picture>&nbsp; Featured repos
 
-> Total logged time since 2020-07-19. Updated every 1 hour. [(Learn how this works)](https://dapobelieve.readthedocs.io/en/latest/#dynamic-ascii-graph)
-
-<!-- prettier-ignore-start -->
-<!-- START_SECTION:ascii_graph -->
-
-[//]: # (```)
-
-[//]: # ()
-[//]: # (             ┼─────────────┬─────────────┬─────────────┬─────────────┬─────────────┬─────────────┬─────────────┤ )
-
-[//]: # (            -7d           -6d           -5d           -4d           -3d           -2d           -1d           now)
-
-[//]: # (```)
-
-<!-- END_SECTION:ascii_graph -->
-<!-- prettier-ignore-end -->
-
-<!-- links -->
-
-[84.51°]: https://github.com/8451 "84.51° Github Home"
-[issues page]: https://github.com/dapobelieve/dapobelieve/issues "Dapobelieve/issues"
-[linkedin]: https://www.linkedin.com/in/dapo/ "Dapo Abimbola"
+<p>
+<a href="https://github.com/dapobelieve/go-concurrency-sync"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/go-concurrency-sync-dark.png"><img alt="go-concurrency-sync: Practical Go concurrency patterns covering goroutines, channels, and synchronization" src="./assets/repos/go-concurrency-sync-light.png" width="48%"></picture></a>&nbsp;
+<a href="https://github.com/dapobelieve/go-hardware"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/go-hardware-dark.png"><img alt="go-hardware: A curated directory of Go libraries, tools, and tutorials for embedded and hardware projects" src="./assets/repos/go-hardware-light.png" width="48%"></picture></a>
+</p>
+<p>
+<a href="https://github.com/dapobelieve/here-we-go"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/here-we-go-dark.png"><img alt="here-we-go: Hundreds of hands-on examples and exercises for learning idiomatic Go" src="./assets/repos/here-we-go-light.png" width="48%"></picture></a>&nbsp;
+<a href="https://github.com/dapobelieve/cli-messenger"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/cli-messenger-dark.png"><img alt="cli-messenger: A command-line chat server and client with ngrok forwarding for owning your chats" src="./assets/repos/cli-messenger-light.png" width="48%"></picture></a>
+</p>
