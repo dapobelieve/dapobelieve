@@ -38,14 +38,3 @@ Shipping simple, scalable, and secure web and mobile applications from local dev
 </td>
 </tr>
 </table>
-
-### <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/head-repos-dark.png"><img alt="" src="./assets/icons/head-repos-light.png" height="24" align="top"></picture>&nbsp; Featured repos
-
-<p>
-<a href="https://github.com/dapobelieve/go-concurrency-sync"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/go-concurrency-sync-dark.png"><img alt="go-concurrency-sync: Practical Go concurrency patterns covering goroutines, channels, and synchronization" src="./assets/repos/go-concurrency-sync-light.png" width="48%"></picture></a>&nbsp;
-<a href="https://github.com/dapobelieve/go-hardware"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/go-hardware-dark.png"><img alt="go-hardware: A curated directory of Go libraries, tools, and tutorials for embedded and hardware projects" src="./assets/repos/go-hardware-light.png" width="48%"></picture></a>
-</p>
-<p>
-<a href="https://github.com/dapobelieve/here-we-go"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/here-we-go-dark.png"><img alt="here-we-go: Hundreds of hands-on examples and exercises for learning idiomatic Go" src="./assets/repos/here-we-go-light.png" width="48%"></picture></a>&nbsp;
-<a href="https://github.com/dapobelieve/cli-messenger"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repos/cli-messenger-dark.png"><img alt="cli-messenger: A command-line chat server and client with ngrok forwarding for owning your chats" src="./assets/repos/cli-messenger-light.png" width="48%"></picture></a>
-</p>
